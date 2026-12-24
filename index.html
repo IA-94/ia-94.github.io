@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ignacio Pérez · Data analytics portfolio</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f8f5ec; color: #24281f; font: 1.1rem/1.55 system-ui, sans-serif }
+    main { width: min(90%, 56rem); margin: 7vh auto }
+    header, article { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+    header { border-bottom: 3px double; padding-bottom: 1rem; flex-wrap: wrap }
+    h1, h2 { font: normal 2rem Georgia, serif; margin: 0 }
+    h2 { font-size: clamp(2.4rem,6vw,4rem); line-height: 1.1; letter-spacing: -.04em }
+    article { padding: clamp(2rem,8vw,5rem) 0; border-bottom: 1px solid }
+    .label { font: bold .8rem system-ui, sans-serif; letter-spacing: .15em; text-transform: uppercase; color: #883821 }
+    p { max-width: 45ch }
+    a { color: #155948; text-underline-offset: .25em }
+    a:hover { color: #883821 }
+    .crest { width: 32%; padding: 5%; color: #155948; background: repeating-linear-gradient(135deg, transparent 0 4px, #dedbd0 4px 5px) }
+    @media (max-width: 680px) {
+      article { flex-direction: column-reverse; align-items: start }
+      .crest { width: 7rem; padding: .75rem }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>Ignacio Pérez</h1><a href="https://github.com/IA-94">GitHub profile</a></header>
+    <article>
+      <div>
+        <p class="label">01 &nbsp; / &nbsp; Data analytics</p>
+        <h2>The Chess Ledger</h2>
+        <p>Which opening should I practice next? I built this dashboard to compare my Lichess results by opening, color and time control, then see where my accuracy drops during a game.</p>
+        <a href="https://github.com/IA-94/the-chess-ledger">Explore the source code</a>
+      </div>
+      <svg class="crest" viewBox="0 0 80 80" aria-hidden="true">
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4"><path d="M0 4L4 0" stroke="currentColor" stroke-width="1.2"/></pattern></defs>
+<g fill="currentColor"><path d="M15 71h53v5H15zm4-7h45l3 5H16zm2-2c1-15 20-20 16-33l-7 10-10 3-4 7-9-7 5-12 12-15-1-12 9 7 9-8-1 10C62 14 69 34 62 62Z"/>
+<path d="M45 12Q71 14 69 60L66 60Q70 26 45 12" /></g>
+<path d="M41 16Q61 31 31 57H57Q64 25 41 16" fill="var(--paper)"/><path d="M41 16Q61 31 31 57H57Q64 25 41 16" fill="url(#hatch)"/>
+<path stroke="var(--paper)" stroke-width="2" fill="none" d="M22 25l6-3-2 4M11 40l3-4m2 8 4-5 9-3 7-11M27 12l-1-4m7 6 5-6"/></svg>
+    </article>
+  </main>
+</body>
+</html>
