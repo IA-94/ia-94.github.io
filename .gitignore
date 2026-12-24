@@ -1,0 +1,25 @@
+# Local files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.venv/
+__pycache__/
+*.part
+
+# Keep pipeline inputs and intermediate datasets out of the site
+/data/
+/notebooks/
+*.ndjson
+*.parquet
+*.csv
+*.tsv
+*.ipynb
+*.zip
+
+# Only the reviewed Chess Ledger snapshot belongs here
+/projects/the-chess-ledger/data/*
+!/projects/the-chess-ledger/data/players.json
+!/projects/the-chess-ledger/data/games/
+/projects/the-chess-ledger/data/games/*
+!/projects/the-chess-ledger/data/games/ignacioperezf.json
